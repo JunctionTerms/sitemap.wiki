@@ -1,4 +1,4 @@
-0. [[Prime Identity|Home|]]
+0. [[Mapping System|Home|]]
 0. [[Addition Zones (0-18)|0|]]
 0. [[True Prime Pairs|2|]]
 0. [[Primes Platform|3|]]
